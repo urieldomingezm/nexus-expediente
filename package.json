@@ -4,7 +4,7 @@
   "description": "Employee digital file: required documents by job, statuses, expirations and progress. Accessible, isolated with Shadow DOM and dependency-free.",
   "license": "MIT",
   "author": "Angel Uriel Domínguez Medina (DevMedina) (https://devmedina.is-a.dev/)",
-  "homepage": "https://github.com/urieldomingezm/nexus-expediente#readme",
+  "homepage": "https://expediente.nexusdev.tech/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/urieldomingezm/nexus-expediente.git"
