@@ -74,7 +74,8 @@ test.describe('vista de equipo', () => {
     await p.setViewportSize({ width: 360, height: 740 })
     await montar(p)
     await expect(p.locator('td[data-et="Persona"]').first()).toBeVisible()
-    expect(await p.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)
+    // La vista de celular se aplica un cuadro después de medir el ancho (ResizeObserver): hay que esperarla.
+    await expect.poll(() => p.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360)
     expect(await axe(p)).toEqual([])
   })
 })
